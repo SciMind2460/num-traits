@@ -51,6 +51,7 @@ pub trait PrimInt:
     + CheckedMul<Output = Self>
     + CheckedDiv<Output = Self>
     + Saturating
+    + SimdElement
 {
     /// Returns the number of ones in the binary representation of `self`.
     ///
